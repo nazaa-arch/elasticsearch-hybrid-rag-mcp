@@ -1,5 +1,7 @@
 # Elasticsearch Hybrid RAG & Agent Memory MCP Server
 
+[![CI](https://github.com/nazaa-arch/elasticsearch-hybrid-rag-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/elasticsearch-hybrid-rag-mcp/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 An enterprise-ready Model Context Protocol (MCP) server combining **BM25 lexical search** and **dense vector kNN search** via **Reciprocal Rank Fusion (RRF)** for enterprise hybrid RAG and long-term AI agent memory.
 
 Includes:
