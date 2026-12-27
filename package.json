@@ -1,6 +1,6 @@
 {
   "name": "elasticsearch-hybrid-rag-mcp",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "TypeScript MCP server combining BM25 lexical search and dense vector search for enterprise hybrid RAG and agent memory.",
   "type": "module",
   "main": "dist/index.js",
